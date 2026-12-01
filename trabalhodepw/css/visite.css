@@ -1,0 +1,110 @@
+:root {
+    --preto: #111111;
+    --vermelho: #C92332;
+    --branco: #FFFFFF;
+    --cinza: #242424;
+    --cinza-claro: #E5E5E5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Figtree", sans-serif;
+    color: var(--preto);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+
+main {
+    flex: 1;
+}
+
+ul { list-style: none; }
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5vw;
+    background: var(--preto);
+    color: var(--branco);
+}
+
+.logo { font-weight: 800; font-size: 1.5rem; }
+.cor-negrito { color: var(--vermelho); }
+
+.menu { display: flex; gap: 1.5rem; }
+.menuzin a:hover { color: var(--vermelho); }
+
+.loja {
+    width: 100%;
+    max-height: 450px;
+    overflow: hidden;
+}
+
+.loja img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.secao { padding: 6vh 5vw; }
+
+.visite-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 900px;
+}
+
+
+.horarios {
+    background: var(--cinza-claro);
+    padding: 3rem;
+    border-radius: 16px;
+    border-left: 8px solid var(--vermelho);
+}
+
+.horarios h3 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--preto);
+}
+
+.lista-horarios li {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.1rem 0;
+    font-size: 1.25rem;
+    border-bottom: 1px dashed #999;
+}
+
+.lista-horarios li{ font-weight: 600; }
+
+.lista-horarios li {
+    color: var(--vermelho);
+    font-weight: 800;
+}
+
+
+.endereco {
+    margin-top: 2rem;
+    font-size: 1.15rem;
+    color: var(--cinza);
+}
+
+.rodape {
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 5vw;
+    background: var(--preto);
+    color: var(--cinza-claro);
+    font-size: 0.9rem;
+}
